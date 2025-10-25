@@ -158,17 +158,6 @@ Note: This is a simple 2-layer network. Performance can be improved with:
 - Data augmentation
 
 
-
-## License
-
-See LICENSE.txt for details.
-
-
-## References
-
-- [MNIST Database](http://yann.lecun.com/exdb/mnist/)
-
-
 ## Author
 
 Built as an educational resource for understanding neural network fundamentals.
